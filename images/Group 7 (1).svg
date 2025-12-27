@@ -1,0 +1,10 @@
+<svg id="Group_7" data-name="Group 7" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20.73" height="40" viewBox="0 0 20.73 40">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_20" data-name="Rectangle 20" width="20.73" height="40" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Group_6" data-name="Group 6" clip-path="url(#clip-path)">
+    <path id="Path_2" data-name="Path 2" d="M6.146,40c-.007-.169-.019-.337-.02-.506q0-8.59,0-17.18v-.55H0V14.652H6.126c0-.2,0-.351,0-.5.008-1.861-.039-3.725.038-5.583A8.9,8.9,0,0,1,8.5,2.6,8.212,8.212,0,0,1,12.9.242a16.7,16.7,0,0,1,4.16-.206c1.13.043,2.259.141,3.388.217A2.638,2.638,0,0,1,20.73.3V6.644c-.135,0-.271,0-.408,0-1.392.02-2.786,0-4.175.072a2.515,2.515,0,0,0-2.64,2.65c-.071,1.715-.024,3.435-.028,5.153a.5.5,0,0,0,.045.114H20.5l-.915,7.111H13.5c-.013.153-.032.264-.032.375q0,8.8,0,17.61c0,.091.013.181.019.272Z" transform="translate(0 0)" fill="#fff"/>
+  </g>
+</svg>

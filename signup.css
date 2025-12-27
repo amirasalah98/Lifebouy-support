@@ -1,0 +1,72 @@
+.signup-sec{
+    width: 90%;
+    background-color: #F4F4F4;
+    border: 1px solid #F4F4F4;
+    border-radius: 3px;
+    margin: auto;
+    padding: 5vw;
+}
+.signup-sec-all{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    justify-content: space-between;
+}
+.signup-text{
+    width: 30%;
+}
+.signup-form{
+    width: 50%;
+}
+form input,.contry-sec-all{
+    display: block;
+    margin-top: 2vw;
+    border: none;
+    padding: 1vw;
+}
+input:focus{
+    border:1px solid #E51F1F;
+    outline: #E51F1F;
+}
+input:focus::placeholder {
+    color: #E51F1F;
+  }
+.submit{
+    background-color: #E51F1F;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+  }
+.submit:hover{
+    background-color: black;
+  }
+  .country-select input, .country-select input[type=text] {
+    
+  }
+
+
+  @media only screen and (max-width: 768px) {
+    .signup-sec{
+        width: 100%;
+    }
+    .signup-sec-all{
+        flex-direction: column;
+
+    }
+    .signup-text h2{
+        margin-bottom: 3vw;
+    }
+    .signup-text p{
+        margin-bottom: 5vw;
+    }
+    .signup-text,.signup-form{
+        width: 90%;
+        margin: auto;
+    }
+    form input{
+        width: 100%;
+        margin-top: 2vw;
+    }
+ 
+  }
+  
